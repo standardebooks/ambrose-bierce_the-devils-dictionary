@@ -31,12 +31,12 @@
 		<dc:title id="title">The Devil’s Dictionary</dc:title>
 		<meta property="file-as" refines="#title">Devil’s Dictionary, The</meta>
 		<dc:subject id="subject-1">English language--Dictionaries--Humor</dc:subject>
-		<dc:subject id="subject-2">English language--Semantics--Humor</dc:subject>
-		<dc:subject id="subject-3">Vocabulary--Humor</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2009124970</meta>
+		<dc:subject id="subject-2">English language--Semantics--Humor</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh42099656</meta>
+		<dc:subject id="subject-3">Vocabulary--Humor</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2010117990</meta>
 		<meta property="schema:genre">Satire</meta>
